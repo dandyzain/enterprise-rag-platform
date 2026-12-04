@@ -7,10 +7,12 @@ Dokumentasi ini menjelaskan konfigurasi deployment, repositori Git (GitLab & Git
 ## 🌐 1. Live Production Deployment (Vercel)
 
 Aplikasi telah berhasil di-deploy ke **Vercel Production**:
-* **Live Production URL:** [https://enterprise-rag-platform-two.vercel.app](https://enterprise-rag-platform-two.vercel.app)
-* **Direct Deployment URL:** [https://enterprise-rag-platform-nuzbmjy6n-dandy-rahmat-zains-projects.vercel.app](https://enterprise-rag-platform-nuzbmjy6n-dandy-rahmat-zains-projects.vercel.app)
-* **Vercel Project Dashboard:** [https://vercel.com/dandy-rahmat-zains-projects/enterprise-rag-platform](https://vercel.com/dandy-rahmat-zains-projects/enterprise-rag-platform)
-* **Health Check Endpoint:** [https://enterprise-rag-platform-two.vercel.app/api/health](https://enterprise-rag-platform-two.vercel.app/api/health)
+* **Live Production URL:** [https://enterprise-rag-platform-gamma.vercel.app](https://enterprise-rag-platform-gamma.vercel.app)
+* **Team Alias:** [https://enterprise-rag-platform-dandyzainwork-5229.vercel.app](https://enterprise-rag-platform-dandyzainwork-5229.vercel.app)
+* **Vercel Project Dashboard:** [https://vercel.com/dandyzainwork-5229/enterprise-rag-platform](https://vercel.com/dandyzainwork-5229/enterprise-rag-platform)
+* **Health Check Endpoint:** [https://enterprise-rag-platform-gamma.vercel.app/api/health](https://enterprise-rag-platform-gamma.vercel.app/api/health)
+
+Project Vercel terhubung ke repo GitHub `dandyzain/enterprise-rag-platform` dengan production branch `master`: setiap push ke `master` otomatis di-deploy ke produksi, dan branch lain mendapat Preview Deployment. `AUTH_SECRET` sudah diatur untuk Production & Preview.
 
 ### ⚠️ Wajib sebelum deploy versi ini ke produksi
 Versi ini menambahkan akun sungguhan dan penyimpanan permanen. Atur di **Vercel → Project → Settings → Environment Variables**:
